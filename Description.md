@@ -1,0 +1,1 @@
+Le e-commercial Sen consommer local vous présente des produit locaux fabriqué au Sénégal par des femmes sénégalaise .il permettra aux consommateurs de faire leurs commande via internet et bénéficier une livraison a domicile.
