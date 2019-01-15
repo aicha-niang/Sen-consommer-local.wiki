@@ -1,1 +1,1 @@
-Les diagrammes de cas d'utilisation
+![E:/networkl2TDSI/dev-mobil/projet/Sen-consommer-local/Swot.png]
