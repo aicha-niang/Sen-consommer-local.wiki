@@ -1,1 +1,1 @@
-![E:/networkl2TDSI/dev-mobil/projet/Sen-consommer-local/Swot.png]
+Diagramme SWOT
