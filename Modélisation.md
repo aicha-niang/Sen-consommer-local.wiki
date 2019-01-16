@@ -1,2 +1,1 @@
-![](https://github.com/aicha-niang/Sen-consommer-local/commit/e8d985d6699f5bd7c7b845665c38c55efa6be1e8)
-Diagramme SWOT
+![](![alt tag](https://user-images.githubusercontent.com/45371078/51270686-e30c5a00-19c5-11e9-8ee9-eea415deecb3.PNG))
