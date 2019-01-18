@@ -1,4 +1,5 @@
-wire framing page d'accueil
+wire framing 
+page d'accueil
 ![](![alt tag](https://user-images.githubusercontent.com/45371078/51417147-f7468780-1b7c-11e9-814b-d039e6f967ec.PNG))
 première page de présentation des produits
 ![]![](![alt tag](https://user-images.githubusercontent.com/45371078/51417306-ae430300-1b7d-11e9-8f45-79966437aaa3.PNG))
